@@ -1,0 +1,23 @@
+{
+  "name": "paper-snapshot-skills",
+  "owner": {
+    "name": "Bhushan Mishra",
+    "url": "https://github.com/MishraBhushan"
+  },
+  "metadata": {
+    "description": "Agent skills for importing live web routes into Paper as editable layers",
+    "version": "0.1.0",
+    "repository": "https://github.com/MishraBhushan/paper-snapshot-skills"
+  },
+  "plugins": [
+    {
+      "name": "paper-snapshot",
+      "description": "Import a live, authenticated web route into Paper as editable layers, then prove nothing was dropped with a text-diff gate.",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "Bhushan Mishra"
+      }
+    }
+  ]
+}

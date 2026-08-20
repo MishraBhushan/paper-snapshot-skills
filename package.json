@@ -1,0 +1,21 @@
+{
+  "name": "paper-snapshot-skills",
+  "version": "0.1.0",
+  "description": "Agent skills for importing live web routes into Paper as editable layers.",
+  "homepage": "https://github.com/MishraBhushan/paper-snapshot-skills",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MishraBhushan/paper-snapshot-skills.git"
+  },
+  "bugs": "https://github.com/MishraBhushan/paper-snapshot-skills/issues",
+  "author": "Bhushan Mishra",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "lint": "node scripts/lint-skills.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
