@@ -17,5 +17,14 @@
     "chrome-devtools",
     "mcp"
   ],
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Paper Snapshot",
+    "shortDescription": "Import live routes into Paper as editable layers.",
+    "longDescription": "Capture live web routes into Paper as editable layers and verify every text run arrived.",
+    "developerName": "Bhushan Mishra",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Import this live route into Paper and verify the result."
+  }
 }
