@@ -42,6 +42,18 @@ Full detail, and why each line is non-negotiable: [REQUIREMENTS.md](REQUIREMENTS
 
 ## Install
 
+### Codex
+
+Ask Codex's built-in installer to install both skills from this repository:
+
+```text
+$skill-installer install both skills from https://github.com/MishraBhushan/paper-snapshot-skills
+```
+
+The repository also includes `.codex-plugin/plugin.json` for plugin distribution.
+
+### Claude Code
+
 ```bash
 claude plugin marketplace add MishraBhushan/paper-snapshot-skills
 claude plugin install paper-snapshot

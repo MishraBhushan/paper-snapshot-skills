@@ -1,0 +1,21 @@
+{
+  "name": "paper-snapshot",
+  "version": "0.1.0",
+  "description": "Get a live, authenticated web route into Paper as editable layers — not a screenshot. Two proven paths: the Paper Snapshot extension driven end to end, or a portable DOM capture rebuilt with write_html. Both finish with a text-diff gate that must hit zero before the import counts as done.",
+  "author": {
+    "name": "Bhushan Mishra"
+  },
+  "homepage": "https://github.com/MishraBhushan/paper-snapshot-skills",
+  "repository": "https://github.com/MishraBhushan/paper-snapshot-skills",
+  "license": "MIT",
+  "keywords": [
+    "paper",
+    "paper-design",
+    "design-to-code",
+    "code-to-design",
+    "agent-skills",
+    "chrome-devtools",
+    "mcp"
+  ],
+  "skills": "./skills/"
+}

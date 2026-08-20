@@ -130,9 +130,9 @@ function noPluralReferences(skill, dir) {
 }
 
 /**
- * Two manifests on purpose: `plugin.json` at the root is the open Agent Plugins standard
- * (https://agent-plugins.org), `.claude-plugin/plugin.json` is what Claude Code reads. Same
- * plugin, two readers — so they must not drift.
+ * Three manifests on purpose: `plugin.json` at the root is the open Agent Plugins standard
+ * (https://agent-plugins.org), while Codex and Claude Code read their own manifests. Same plugin,
+ * three readers — so they must not drift.
  */
 const AGENT_PLUGINS_SCHEMA = "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json";
 const SPEC_KEYS = new Set([
@@ -143,6 +143,7 @@ const SPEC_KEYS = new Set([
 function checkManifests() {
   const read = (path) => JSON.parse(readFileSync(join(ROOT, path), "utf8"));
   const spec = read("plugin.json");
+  const codex = read(".codex-plugin/plugin.json");
   const claude = read(".claude-plugin/plugin.json");
   const market = read(".claude-plugin/marketplace.json");
   const pkg = read("package.json");
@@ -160,6 +161,9 @@ function checkManifests() {
   if (spec.name !== claude.name) {
     fail("plugin.json", `name "${spec.name}" != .claude-plugin/plugin.json name "${claude.name}".`);
   }
+  if (spec.name !== codex.name) {
+    fail("plugin.json", `name "${spec.name}" != .codex-plugin/plugin.json name "${codex.name}".`);
+  }
   if (market.plugins[0].name !== spec.name) {
     fail("marketplace.json", `entry name "${market.plugins[0].name}" != plugin name "${spec.name}".`);
   }
@@ -169,6 +173,7 @@ function checkManifests() {
 
   const versions = {
     "plugin.json": spec.version,
+    ".codex-plugin/plugin.json": codex.version,
     ".claude-plugin/plugin.json": claude.version,
     "marketplace.json metadata": market.metadata.version,
     "marketplace.json entry": market.plugins[0].version,
